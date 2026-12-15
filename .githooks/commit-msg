@@ -1,0 +1,5 @@
+#!/bin/sh
+# Reject commit messages that do not follow Conventional Commits.
+[ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
+
+exec cog verify --file "$1"

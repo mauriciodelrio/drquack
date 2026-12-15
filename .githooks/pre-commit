@@ -1,0 +1,8 @@
+#!/bin/sh
+# Block the commit if the code is unformatted, has lint warnings or failing tests.
+set -e
+[ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
+
+cargo fmt --check
+cargo clippy --all-targets -- -D warnings
+cargo test --quiet

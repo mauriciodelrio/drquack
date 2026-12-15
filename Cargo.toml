@@ -1,0 +1,7 @@
+[package]
+name = "drquack"
+version = "0.1.0"
+edition = "2024"
+description = "Static analysis CLI that gives your codebase a health check. Trust me, I'm a duck."
+
+[dependencies]
